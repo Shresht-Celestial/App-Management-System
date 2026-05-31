@@ -1,0 +1,81 @@
+.project-card {
+  width: 100%;
+  min-height: 150px;
+
+  padding: 2%;
+
+  background-color: white;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  text-decoration: none;
+  color: #222;
+
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.project-icon-div {
+  width: 60px;
+  height: 60px;
+
+  border-radius: 10px;
+
+  background-color: #7c3aed;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.project-icon {
+  font-size: 28px;
+  color: white;
+}
+
+.project-description {
+  width: 70%;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+}
+
+.project-description h2 {
+  font-size: 26px;
+  color: #222;
+}
+
+.project-description p {
+  font-size: 18px;
+  color: #555;
+}
+
+.project-description span {
+  font-size: 17px;
+  color: #555;
+}
+
+.project-routes {
+  width: 5%;
+  height: 100%;
+  display: flex;
+  /* flex-direction: column; */
+  align-items: center;
+}
+
+.route-icon {
+  font-size: 24px;
+  color: #222;
+}
+
+.project-link {
+  text-decoration: none;
+
+  color: inherit;
+}

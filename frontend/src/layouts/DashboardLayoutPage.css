@@ -1,0 +1,16 @@
+.dashboard-layout-page{
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+
+    background-color: #f8fafc;
+}
+
+.dashboard-main-page{
+    width: 82%;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+}

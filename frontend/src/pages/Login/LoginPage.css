@@ -1,0 +1,202 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f5f3ff;
+}
+
+.login-page{
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+}
+
+
+/* LEFT SECTION */
+
+.login-left{
+    width: 40%;
+    min-height: 100vh;
+
+    background-color: #ede9fe;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 40px;
+
+    padding: 40px;
+}
+
+.logo-div h1{
+    font-size: 45px;
+    color: #7c3aed;
+}
+
+.login-left-content{
+    text-align: center;
+}
+
+.login-left-content h2{
+    font-size: 28px;
+    color: #444;
+    line-height: 45px;
+}
+
+
+
+/* RIGHT SECTION */
+
+.login-right{
+    width: 60%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #ffffff;
+}
+
+.login-card{
+    width: 60%;
+
+    background-color: white;
+
+    padding: 40px;
+
+    border-radius: 15px;
+
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+.login-welcome{
+    margin-bottom: 30px;
+}
+
+.login-welcome h1{
+    font-size: 38px;
+    color: #222;
+
+    margin-bottom: 10px;
+}
+
+.login-welcome p{
+    color: gray;
+    font-size: 18px;
+}
+
+
+
+/* FORM */
+
+.form-data form{
+    display: flex;
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+.form-data label{
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.form-data input{
+    padding: 15px;
+
+    border: 1px solid #d4d4d8;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-size: 16px;
+}
+
+.form-data input:focus{
+    border: 1px solid #7c3aed;
+}
+
+
+
+/* REMEMBER + FORGOT */
+
+.remember-forgot-div{
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 10px;
+}
+
+.remember-div{
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+}
+
+.forgot-div p{
+    color: #7c3aed;
+    cursor: pointer;
+
+    font-weight: 600;
+}
+
+
+
+/* BUTTON */
+
+.login-button{
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background-color: #7c3aed;
+
+    color: white;
+
+    font-size: 18px;
+
+    margin-top: 20px;
+
+    cursor: pointer;
+}
+
+.login-button:hover{
+    background-color: #6d28d9;
+}
+
+
+
+/* SIGNUP */
+
+.signup-div{
+    margin-top: 25px;
+
+    text-align: center;
+}
+
+.signup-div span{
+    color: #7c3aed;
+
+    font-weight: 600;
+
+    margin-left: 5px;
+
+    cursor: pointer;
+}

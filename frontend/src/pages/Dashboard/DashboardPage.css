@@ -1,0 +1,156 @@
+.dashboard-page-container{
+    width: 100%;
+
+    padding: 3%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 30px;
+
+    background-color: #f8fafc;
+}
+
+.dashboard-top-section{
+    width: 100%;
+
+    display: flex;
+
+    gap: 2%;
+}
+
+.dashboard-bottom-section{
+    width: 100%;
+
+    display: flex;
+
+    gap: 2%;
+}
+
+.recent-project-container{
+    width: 58%;
+    min-height: 380px;
+
+    background-color: white;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 15px;
+
+    padding: 2%;
+}
+
+.recent-project-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 20px;
+}
+
+.recent-project-header h2{
+    font-size: 20px;
+    color: #222;
+}
+
+.recent-project-header p{
+    font-size: 14px;
+    color: #7c3aed;
+
+    cursor: pointer;
+}
+
+.task-overview-container{
+    width: 40%;
+    min-height: 380px;
+
+    background-color: white;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 15px;
+
+    padding: 2%;
+}
+
+.task-overview-container h2{
+    font-size: 20px;
+    color: #222;
+}
+
+.task-overview-content{
+    height: 80%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.circle-chart-div{
+    width: 160px;
+    height: 160px;
+
+    border-radius: 50%;
+
+    background: conic-gradient(
+        #7c3aed 0% 35%,
+        #3b82f6 35% 60%,
+        #f59e0b 60% 78%,
+        #22c55e 78% 100%
+    );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.inner-circle{
+    width: 90px;
+    height: 90px;
+
+    border-radius: 50%;
+
+    background-color: white;
+}
+
+.task-status-list{
+    display: flex;
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+.task-status-list p{
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    font-size: 15px;
+
+    color: #333;
+}
+
+.todo-dot,
+.progress-dot,
+.verify-dot,
+.done-dot{
+    width: 10px;
+    height: 10px;
+
+    border-radius: 50%;
+}
+
+.todo-dot{
+    background-color: #7c3aed;
+}
+
+.progress-dot{
+    background-color: #3b82f6;
+}
+
+.verify-dot{
+    background-color: #f59e0b;
+}
+
+.done-dot{
+    background-color: #22c55e;
+}

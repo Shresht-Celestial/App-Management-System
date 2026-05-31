@@ -1,0 +1,83 @@
+{
+  "users": [
+    {
+      "name": "Ravi",
+      "email": "ravi@gmail.com",
+      "password": "ravi",
+      "role": "Frontend Developer",
+      "id": "oOVJYWqr6UQ"
+    },
+    {
+      "name": "Shresht",
+      "email": "shresht@gmail.com",
+      "password": "shresht",
+      "role": "Frontend Developer",
+      "id": "KM5QehtZDrA"
+    }
+  ],
+  "projects": [
+    {
+      "userId": [
+        "oOVJYWqr6UQ"
+      ],
+      "projectName": "flow board",
+      "description": "jnkm",
+      "taskCount": 0,
+      "id": "OtrGvfyuSu8"
+    },
+    {
+      "userId": [
+        "oOVJYWqr6UQ"
+      ],
+      "projectName": "Chef Claude",
+      "description": "vhb jnkml",
+      "taskCount": 0,
+      "id": "bYejL3TUvOk"
+    },
+    {
+      "userId": [],
+      "projectName": "Travel Journal",
+      "description": "dcfvghbjn",
+      "taskCount": 0,
+      "id": "v8ZN2Obtgw8"
+    },
+    {
+      "userId": [],
+      "projectName": "GitHub Profile Explorer",
+      "description": "bv nm,",
+      "taskCount": 0,
+      "id": "SdJkHfySNUw"
+    },
+    {
+      "userId": [],
+      "projectName": "jhfksda",
+      "description": "bhjdnksaxz",
+      "taskCount": 0,
+      "id": "JUaRjbtGl9k"
+    },
+    {
+      "userId": [],
+      "projectName": "New Project",
+      "description": "b csx",
+      "taskCount": 0,
+      "id": "FjN5K8XY0_E"
+    },
+    {
+      "userId": [],
+      "projectName": "New 1",
+      "description": "nj cmdx",
+      "taskCount": 0,
+      "id": "BQXhprVzOz4"
+    }
+  ],
+  "tasks": [
+    {
+      "assignie": "KM5QehtZDrA",
+      "projectId": "OtrGvfyuSu8",
+      "title": "test",
+      "status": "To-do",
+      "id": "3e9MkVr6O4U"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,60 @@
+.recent-project-card{
+    width: 100%;
+
+    padding: 4% 0%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.recent-project-left-section{
+    width: 70%;
+
+    display: flex;
+    align-items: center;
+
+    gap: 5%;
+}
+
+.recent-project-icon-div{
+    width: 50px;
+    height: 50px;
+
+    border-radius: 12px;
+
+    background-color: #f3e8ff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.recent-project-icon{
+    font-size: 20px;
+    color: #7c3aed;
+}
+
+.recent-project-details{
+    display: flex;
+    flex-direction: column;
+
+    gap: 6px;
+}
+
+.recent-project-details h3{
+    font-size: 16px;
+    color: #222;
+}
+
+.recent-project-details p{
+    font-size: 14px;
+    color: #777;
+}
+
+.recent-project-right-section p{
+    font-size: 15px;
+    color: #555;
+}
